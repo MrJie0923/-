@@ -1,0 +1,16 @@
+{
+  "name": "zhishang-qilv",
+  "private": true,
+  "scripts": {
+    "test": "node test.cjs && node src3d/test.mjs && node src3d/models.test.mjs",
+    "build": "node build3d.cjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "esbuild": "^0.25.11",
+    "sharp": "^0.35.6"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  }
+}

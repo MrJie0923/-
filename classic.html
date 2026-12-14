@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>纸上奇旅 · 大麦与小满</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="assets/cover.webp">
+</head>
+<body>
+<main id="game">
+<div id="cover"></div>
+<canvas id="scene" width="1600" height="900" aria-label="双人冒险游戏场景"></canvas>
+<section id="home">
+ <div class="titleblock">
+ <div class="line"><i></i>大麦与小满<i></i></div>
+ <h1><img src="assets/logo.webp" alt="纸上奇旅"></h1>
+ <p class="prologue">小满画完最后一笔，爸爸和她掉进了画里。</p>
+ <button class="gold" data-do="start"><b data-icon="play"></b>开始冒险</button>
+ <nav><button data-do="chapters"><b data-icon="book"></b>章节选择</button><span></span><button data-do="demo"><b data-icon="movie"></b>观看演示</button></nav>
+ </div>
+ <button class="how" data-do="help"><b data-icon="pad"></b>操作指南</button>
+ <button class="sketch" data-do="sketch"><span class="paper"></span>原画手册<b data-icon="arrow"></b></button>
+</section>
+<div id="hud" hidden>
+ <div class="levelinfo"><small id="part"></small><strong id="zone"></strong><span id="stars"></span></div>
+ <div id="aim"></div>
+ <div id="keys"></div>
+ <div id="touch"></div>
+</div>
+<div id="top">
+ <button class="round" data-do="sound" title="声音" aria-label="声音"><b data-icon="sound"></b></button>
+ <button class="round" data-do="full" title="全屏" aria-label="全屏"><b data-icon="full"></b></button>
+ <button class="round" data-do="pause" aria-label="暂停" title="暂停" hidden><b data-icon="pause"></b></button>
+</div>
+<div id="modal" hidden></div>
+</main>
+<script src="world.js"></script>
+<script src="paint.js"></script>
+<script src="app.js"></script>
+</body></html>
